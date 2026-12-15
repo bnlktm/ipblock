@@ -2361,4 +2361,4 @@ http://198.211.104.54/data.js
 http://167.254.242.39/cellbudget.exe
 *.verify.windows-upgrade.app/api/v1/pods
 *.verify.windows-upgrade.app
-*.anydesk.com
+
