@@ -428,5 +428,5 @@ verify.windows-upgrade.app
 *.198.211.104.54/data.js
 *.167.254.242.39/cellbudget.exe
 *.verify.windows-upgrade.app/api/v1/pods
-
-
+*.api.abra-cadabra.cfd
+*.abra-cadabra.sbs
