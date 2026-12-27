@@ -677,3 +677,7 @@ verify.windows-upgrade.app
 *.yoyonarii.workers.dev
 *.shannon-swift.workers.dev
 *.heliumcomedy.site
+*.transport.bonto.page
+*.cdnjs.bonto.page
+*.cc2.bonto.page
+*.vue.bonto.page
